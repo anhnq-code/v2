@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary Colors (UI Kit) -->
+    <color name="primary">#FF4CAF50</color>
+    <color name="primary_dark">#FF2F6B2F</color>
+    <color name="primary_light">#FF8BC34A</color>
+    <color name="accent">#FF66BB6A</color>
+
+    <!-- Background Colors -->
+    <color name="background">#FF121212</color>
+    <color name="surface">#FF1E1E1E</color>
+    <color name="card_background">#FF1E1E1E</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#FFB0B0B0</color>
+    <color name="text_hint">#FF707070</color>
+
+    <!-- Expense Colors -->
+    <color name="expense_red">#FFEF5350</color>
+    <color name="income_green">#FF4CAF50</color>
+    <color name="neutral_gray">#FF757575</color>
+
+    <!-- Category Colors (UI Kit) -->
+    <color name="food_color">#FFFFB74D</color>
+    <color name="transport_color">#FF64B5F6</color>
+    <color name="entertainment_color">#FFBA68C8</color>
+    <color name="shopping_color">#FFF06292</color>
+    <color name="health_color">#FF81C784</color>
+    <color name="education_color">#FF7986CB</color>
+    <color name="bills_color">#FF90A4AE</color>
+    <color name="other_color">#FFA1887F</color>
+
+    <!-- Divider -->
+    <color name="divider">#FF333333</color>
+
+    <!-- Error -->
+    <color name="error">#FFEF5350</color>
+
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#FF4CAF50</color>
+    <color name="gradient_end">#FF66BB6A</color>
+</resources>
+

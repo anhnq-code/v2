@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Expense Tracker</string>
+
+    <!-- Thêm loại chi tiêu -->
+    <string name="them_loaichitieu">Add new expense category</string>
+    <string name="them_loaichitieu_type">Expense category</string>
+    <string name="them_loaichitieu_mota">Expense description</string>
+
+    <!-- Main Activity -->
+    <string name="add_expense">Add Expense</string>
+    <string name="total_balance">Total Balance</string>
+    <string name="this_month">This Month</string>
+    <string name="expenses">Expenses</string>
+    <string name="income">Income</string>
+    <string name="recent_transactions">Recent Transactions</string>
+    <string name="view_all">View All</string>
+    <string name="no_transactions">No transactions yet</string>
+    <string name="add_first_transaction">Add your first transaction to get started</string>
+
+    <!-- Add/Edit Expense -->
+    <string name="edit_expense">Edit Expense</string>
+    <string name="cancel">Exit</string>
+    <string name="delete">Delete</string>
+    <string name="enter_amount">Enter amount</string>
+    <string name="enter_description">Enter description</string>
+    <string name="select_category">Select category</string>
+    <string name="select_date">Select date</string>
+
+    <!-- Categories -->
+    <string name="food">Food</string>
+    <string name="transport">Transport</string>
+    <string name="entertainment">Entertainment</string>
+    <string name="shopping">Shopping</string>
+    <string name="health">Health</string>
+    <string name="education">Education</string>
+    <string name="bills">Bills</string>
+    <string name="other">Other</string>
+    <string name="salary">Salary</string>
+    <string name="freelance">Freelance</string>
+    <string name="investment">Investment</string>
+    <string name="gift">Gift</string>
+
+    <!-- Statistics -->
+    <string name="statistics">Statistics</string>
+    <string name="monthly_summary">Monthly Summary</string>
+    <string name="category_breakdown">Category Breakdown</string>
+    <string name="spending_trend">Spending Trend</string>
+    <string name="this_week">This Week</string>
+    <string name="this_year">This Year</string>
+    <string name="day">Day</string>
+    <string name="week">Week</string>
+    <string name="month">Month</string>
+    <string name="year">Year</string>
+    <string name="category_details">Category Details</string>
+
+    <!-- Navigation -->
+    <string name="home">Home</string>
+    <string name="transactions">Transactions</string>
+    <string name="stats">Statistics</string>
+    <string name="settings">Settings</string>
+
+    <!-- Settings -->
+    <string name="currency">Currency</string>
+    <string name="language">Language</string>
+    <string name="export_data">Export Data</string>
+    <string name="about">About</string>
+
+    <!-- Add Expense -->
+    <string name="add_new_expense">Add New Expense</string>
+    <string name="amount">Amount</string>
+    <string name="description">Description</string>
+    <string name="category">Category</string>
+    <string name="date">Date</string>
+    <string name="type">Type</string>
+    <string name="expense">Expense</string>
+    <string name="income_type">Income</string>
+    <string name="save">Save</string>
+    <string name="arrow">Arrow</string>
+
+    <!-- Messages -->
+    <string name="expense_added">Expense added successfully</string>
+    <string name="expense_updated">Expense updated successfully</string>
+    <string name="expense_deleted">Expense deleted successfully</string>
+    <string name="error_occurred">An error occurred</string>
+    <string name="fill_all_fields">Please fill all fields</string>
+    <string name="invalid_amount">Please enter a valid amount</string>
+
+    <!-- Date Format -->
+    <string name="date_format">MMM dd, yyyy</string>
+    <string name="time_format">HH:mm</string>
+
+    <!-- Currency -->
+    <string name="currency_symbol">$</string>
+    <string name="vnd_currency">₫</string>
+
+    <!-- Login/Register -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="sign_in_to_continue">Sign in to continue</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="version">Version 1.0.0</string>
+    <string name="create_account">Create Account</string>
+    <string name="sign_up_to_get_started">Sign up to get started</string>
+    <string name="full_name">Full Name</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="terms_and_conditions">I agree to the Terms and Conditions</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="already_have_account">Already have an account? Sign In</string>
+
+    <!-- Profile -->
+    <string name="profile">Profile</string>
+    <string name="personal">Personal</string>
+    <string name="edit">Edit</string>
+    <string name="member_since">Member since</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="backup">Backup</string>
+    <string name="sync">Sync</string>
+    <string name="logout">Logout</string>
+    <string name="menu">Menu</string>
+    <string name="profile_security">Profile &amp; Security</string>
+    <string name="manage_categories">Manage Categories</string>
+    <string name="backup_sync">Backup &amp; Sync</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="vietnamese">Vietnamese</string>
+    <string name="english">English</string>
+    <string name="select_language">Select Language</string>
+    <string name="features">Features</string>
+    <string name="report">Report</string>
+
+    <!-- Settings -->
+    <string name="profile_settings">Profile</string>
+    <string name="security_settings">Security</string>
+    <string name="options_settings">Options</string>
+    <string name="data_management">Data Management</string>
+    <string name="session_account">SESSION &amp; ACCOUNT</string>
+    <string name="change_password">Change Password</string>
+    <string name="pin_code">PIN Code</string>
+    <string name="fingerprint">Fingerprint</string>
+    <string name="date_format_settings">Date Format</string>
+    <string name="theme">Theme</string>
+    <string name="export_data_settings">Export Data</string>
+    <string name="delete_account">Delete Account</string>
+    <string name="sign_out">Sign Out</string>
+
+    <!-- Statistics -->
+    <string name="weekly_stats">Week</string>
+    <string name="monthly_stats">Month</string>
+    <string name="yearly_stats">Year</string>
+    <string name="average_daily">Average daily</string>
+    <string name="average_weekly">Average weekly</string>
+    <string name="average_monthly">Average monthly</string>
+    <string name="total_spending">Total Spending</string>
+    <string name="total_income">Total Income</string>
+    <string name="balance">Balance</string>
+    <string name="spending_by_category">Spending by Category</string>
+    <string name="top_categories">Top Categories</string>
+    <string name="trend_analysis">Trend Analysis</string>
+
+    <!-- Common -->
+    <string name="search">Search</string>
+    <string name="notifications">Notifications</string>
+    <string name="chevron_right">Chevron Right</string>
+    <string name="more_options">More Options</string>
+    
+    <!-- Additional messages -->
+    <string name="backup_developing">Backup feature is under development</string>
+    <string name="sync_developing">Sync feature is under development</string>
+    <string name="logging_out">Logging out</string>
+    <string name="go_to_backup_sync">Go to Backup &amp; Sync screen</string>
+    <string name="show_about_info">Show app information</string>
+    <string name="error_user_not_found">Error: User information not found</string>
+    <string name="transaction">transaction</string>
+    
+    <!-- Main Screen -->
+    <string name="expense_title">Expenses</string>
+    <string name="total_this_period">Total this period</string>
+    <string name="money_received">Money received</string>
+    <string name="money_spent">Money spent</string>
+    <string name="recent_transactions_title">Recent Transactions</string>
+    <string name="no_transactions_title">No transactions yet</string>
+    <string name="add_first_transaction_message">Add your first transaction to get started</string>
+    
+    <!-- Login Screen -->
+    <string name="app_name_login">My Expense</string>
+    <string name="app_tagline">Smart expense management</string>
+    <string name="login">Sign In</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="no_account">Don\'t have an account? </string>
+    <string name="register_link">Sign Up</string>
+    
+    <!-- Features Menu -->
+    <string name="add_budget_limit">Add Budget Limit</string>
+    <string name="edit_budget_limit">Edit Budget Limit</string>
+    <string name="add_expense_category">Add Expense Category</string>
+    <string name="edit_expense_category">Edit Expense Category</string>
+    <string name="add_expense_item">Add Expense Item</string>
+    <string name="edit_expense_item">Edit Expense Item</string>
+    <string name="category_statistics">Category Statistics</string>
+    <string name="expense_calendar">Expense Calendar</string>
+    <string name="advanced_filter_sort">Advanced Filter &amp; Sort</string>
+    
+    <!-- Add/Edit Expense Item -->
+    <string name="add_expense_item_title">Add Expense Item</string>
+    <string name="edit_expense_item_title">Edit Expense Item</string>
+    <string name="expense_name">Expense Name</string>
+    <string name="start_date">Start Date</string>
+    <string name="end_date">End Date</string>
+    <string name="select_date_picker">Select Date</string>
+    <string name="update_success">Update successful</string>
+    <string name="update_failed">Update failed</string>
+    <string name="save_success">Save successful</string>
+    <string name="save_failed">Save failed</string>
+    <string name="delete_success">Delete successful</string>
+    <string name="delete_failed">Delete failed</string>
+    <string name="invalid_category">Invalid category</string>
+    <string name="no_category_message">No categories available. Please add a category first.</string>
+    
+    <!-- Statistics -->
+    <string name="statistics_title">Statistics</string>
+    <string name="this_month_title">This Month</string>
+    <string name="category_details_title">Category Details</string>
+    
+    <!-- Dialog -->
+    <string name="category_label">Category</string>
+    <string name="total_expense">Total Expense:</string>
+    <string name="percentage">Percentage:</string>
+    <string name="transaction_count">Transaction Count:</string>
+    
+    <!-- Advanced Filter -->
+    <string name="filter_and_sort">Filter &amp; Sort</string>
+    <string name="filter_by_amount">Filter by Amount</string>
+    <string name="filter_by_date">Filter by Date</string>
+    <string name="from_date">From Date</string>
+    <string name="to_date">To Date</string>
+    <string name="filter_by_category">Filter by Category</string>
+    <string name="sort_by">Sort By</string>
+    <string name="reset">Reset</string>
+    <string name="apply">Apply</string>
+    <string name="search_results">Search Results</string>
+    <string name="no_results">No results found</string>
+    
+    <!-- Calendar Expense -->
+    <string name="expense_calendar_title">Expense Calendar</string>
+    <string name="total_expense_label">Total Expense</string>
+    <string name="transaction_count_label">Transaction Count</string>
+    <string name="expense_list">Expense List</string>
+    
+    <!-- Category Statistics -->
+    <string name="category_statistics_title">Category Statistics</string>
+    
+    <!-- Settings -->
+    <string name="account_settings">Account Settings</string>
+    <string name="back">Back</string>
+    <string name="change_password_title">Change Password</string>
+    <string name="backup_data">Backup Data</string>
+    <string name="export_csv">Export CSV</string>
+    <string name="create_sample_data">Create Sample Data (15 days)</string>
+    <string name="delete_all_data">Delete All Data</string>
+    
+    <!-- Notifications -->
+    <string name="notifications_title">Notifications</string>
+    
+    <!-- Confirmation Dialogs -->
+    <string name="confirm_delete">Confirm Delete</string>
+    <string name="confirm_delete_expense">Are you sure you want to delete this expense item?</string>
+    <string name="confirm_delete_category">Are you sure you want to delete expense category \'%s\'?</string>
+    <string name="confirm_delete_budget">Are you sure you want to delete budget \'%s\'?</string>
+    <string name="confirm_delete_expense_type">Are you sure you want to delete expense type \'%s\'?</string>
+    <string name="confirm_delete_expense_limit">Are you sure you want to delete expense limit \'%s\'?</string>
+    <string name="delete_button">Delete</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    
+    <!-- Error Messages -->
+    <string name="error_no_object">Error: No object to delete</string>
+    <string name="error_nothing_to_delete">Error: Nothing to delete</string>
+    <string name="error_cannot_get_user">Error: Cannot get user information</string>
+    
+    <!-- Success Messages -->
+    <string name="delete_expense_success">Expense item deleted successfully</string>
+    <string name="delete_expense_failed">Failed to delete expense item</string>
+    <string name="update_expense_success">Expense item updated successfully</string>
+    <string name="update_expense_failed">Failed to update expense item</string>
+    <string name="generating_sample_data">Generating sample expense data...</string>
+    <string name="sample_data_created">Generated %d expense items in the last 15 days!</string>
+    <string name="sample_data_failed">Cannot generate data. Please check expense categories.</string>
+    
+    <!-- Login/Register Messages -->
+    <string name="please_fill_all_fields">Please fill all fields</string>
+    <string name="password_not_match">Passwords do not match</string>
+    <string name="agree_terms">You must agree to terms of service</string>
+    <string name="email_exists">Email already exists</string>
+    <string name="register_success">Registration successful!</string>
+    <string name="register_failed">Registration failed. Please try again.</string>
+    <string name="login_success">Login successful!</string>
+    <string name="wrong_credentials">Email or password is incorrect</string>
+    
+    <!-- Forgot Password -->
+    <string name="no_email_entered">You have not entered email</string>
+    <string name="please_enter_new_password">Please enter new password</string>
+    <string name="please_enter_confirm_password">Please enter confirm password</string>
+    <string name="password_not_match_new">New password and confirm password do not match</string>
+    <string name="update_password_success">Password updated successfully</string>
+    <string name="update_password_failed">Failed to update password</string>
+    <string name="email_not_exists">Email does not exist, please register</string>
+    
+    <!-- Profile -->
+    <string name="vietnamese_language">Vietnamese</string>
+    <string name="member_since_format">Member since October 2024</string>
+    <string name="insufficient_budget">Insufficient budget for %1$s. Budget: %2$s, Spent: %3$s, Need: %4$s</string>
+    <string name="insufficient_budget_error">Insufficient budget</string>
+    <string name="please_enter_amount">Please enter amount</string>
+    <string name="amount_must_be_positive">Amount must be greater than 0</string>
+    <string name="invalid_amount_format">Invalid amount format</string>
+    <string name="date_format_error">Date format error</string>
+    <string name="select_category_error">Please select category</string>
+    <string name="close">Close</string>
+    <string name="select_all">Select All</string>
+    <string name="total_budget">Total Budget</string>
+    <string name="function_developing">Feature is under development</string>
+    <string name="deleting_personal_data">Deleting personal data</string>
+    <string name="deleting_account">Deleting account</string>
+    <string name="personal_data_deleted">Personal data deleted</string>
+    <string name="all_data_deleted">All data and account deleted</string>
+    <string name="no_expense_data_to_export">No expense data to export.</string>
+    <string name="please_re_login">User information not found. Please login again.</string>
+    <string name="categories">Categories</string>
+    <string name="please_enter_expense_name">Please enter expense name</string>
+    
+    <!-- Cloud Sync -->
+    <string name="cloud_sync">Cloud Sync</string>
+    <string name="sync_status">Sync Status</string>
+    <string name="ready_to_sync">Ready to Sync</string>
+    <string name="never_synced">Never Synced</string>
+    <string name="last_sync">Last Sync</string>
+    <string name="sync_actions">Sync Actions</string>
+    <string name="sync_to_cloud">Upload to Cloud</string>
+    <string name="sync_from_cloud">Download from Cloud</string>
+    <string name="bidirectional_sync">Full Sync (Bidirectional)</string>
+    <string name="syncing_to_cloud">Uploading to cloud...</string>
+    <string name="syncing_from_cloud">Downloading from cloud...</string>
+    <string name="sync_success">Sync Successful</string>
+    <string name="sync_failed">Sync Failed</string>
+    <string name="sync_partial">Partial Sync</string>
+    <string name="sync_to_cloud_success">Data uploaded to cloud successfully!</string>
+    <string name="sync_to_cloud_failed">Failed to upload to cloud. Please try again.</string>
+    <string name="sync_from_cloud_success">Data downloaded from cloud successfully!</string>
+    <string name="sync_from_cloud_failed">Failed to download from cloud. Please try again.</string>
+    <string name="bidirectional_sync_success">Bidirectional sync completed successfully!</string>
+    <string name="bidirectional_sync_partial">Bidirectional sync completed with partial errors.</string>
+    <string name="sync_info_title">ℹ️ Sync Information</string>
+    <string name="sync_info_desc">Cloud sync allows you to store and access your data from multiple devices. Data is encrypted and secured safely.</string>
+</resources>

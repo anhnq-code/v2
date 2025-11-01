@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:name=".ExpenseTrackerApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/avata_app"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/avata_app"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ExpenseTracker"
+        android:localeConfig="@xml/locales_config">
+        <activity
+            android:name=".authen.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+
+        <activity
+            android:name=".authen.RegisterActivity"
+            android:exported="false"
+            />
+
+        <activity
+            android:name=".authen.QuenMKActivity"
+            android:exported="false"
+            />
+        <activity android:name=".MainActivity"
+            android:exported="false"
+            />
+        <activity android:name=".TrangChuActivity"
+            android:exported="false"
+            />
+        <activity android:name=".Feature.Activity.ChucNangActivity"
+            android:exported="false"
+            />
+        <activity android:name=".Feature.Activity.ProfileActivity"
+            android:exported="false"
+            />
+        <activity android:name=".Feature.Activity.SettingsActivity"
+            android:exported="false"
+            />
+        <activity android:name=".Feature.Activity.EditProfileActivity"
+            android:exported="false"
+            />
+        <activity android:name=".Feature.Activity.NotificationActivity"
+            android:exported="false"
+            />
+        <activity android:name=".Feature.Activity.StatisticsActivity"
+            android:exported="false"
+            />
+        <activity android:name=".Feature.Activity.BudgetActivity"
+            android:exported="false"
+            />
+        <activity android:name=".Feature.Activity.AddEditBudgetActivity"
+            android:exported="false"
+            />
+        <activity android:name=".Feature.Activity.CategoryStatisticsActivity"
+            android:exported="false"
+            />
+        <activity android:name=".Feature.Activity.CalendarExpenseActivity"
+            android:exported="false"
+            />
+        <activity android:name=".Feature.Activity.AdvancedFilterActivity"
+            android:exported="false"
+            />
+
+        <!-- Chi tiêu-->
+        <activity android:name=".System.ChiTieuThang.TaochitieuActivity"
+            android:exported="false"
+            />
+        <activity android:name=".Feature.Activity.ChiTieu.LoadChiTieuActivity"
+            android:exported="false"
+            />
+        <activity android:name=".System.ChiTieuThang.SuachitieuActivity"
+            android:exported="false"
+            />
+
+        <!--  Loại chi tiêu-->
+        <activity android:name=".System.Loaichitieu.TaoLoaiChiTieuActivity"
+            android:exported="false"
+            />
+        <activity android:name=".Feature.Activity.LoaiChiTieu.LoadLoaiChitieuActivity"
+            android:exported="false"
+            />
+       <activity android:name=".System.Loaichitieu.SuaLoaiChiTieuActivity"
+           android:exported="false"
+            />
+
+        <!-- Khoản chi tiêu -->
+        <activity android:name=".Feature.Activity.KhoanChiTieu.ThemKhoanChiTieuActivity"
+            android:exported="false"
+            />
+        <activity android:name=".Feature.Activity.KhoanChiTieu.SuaKhoanChiTieuActivity"
+            android:exported="false"
+            />
+        <activity android:name=".Feature.Activity.KhoanChiTieu.DanhSachKhoanChiTieuActivity"
+            android:exported="false"
+            />
+        <activity android:name=".Feature.Activity.CloudSyncActivity"
+            android:exported="false"
+            />
+    </application>
+
+</manifest>
